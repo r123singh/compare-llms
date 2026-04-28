@@ -1,0 +1,6 @@
+# Requirements for the compare-llms project
+pandas
+openai
+anthropic
+google-generativeai
+dotenv
